@@ -27,7 +27,7 @@ ignore = "0.4.33"
 log = "0.4.34"
 # printpdf = { git = "https://github.com/fschutt/printpdf", default-features = false}
 # printpdf = { path = "../printpdf", default-features = false }
-printpdf = { version = "0.12.7", default-features = false, features = [
+printpdf = { version = "0.14.0", default-features = false, features = [
 	"jpeg",
 	"png",
 	"ico",

@@ -9,7 +9,7 @@ jobs:
     steps:
       - name: Install libfontconfig1-dev
         run: sudo apt update && sudo apt install libfontconfig1-dev
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - uses: actions/cache@v6
